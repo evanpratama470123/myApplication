@@ -64,7 +64,7 @@ fun MainScreen() {
 
 @Composable
 fun ScreenContent(modifier: Modifier = Modifier) {
-    var number by remember { mutableIntStateOf(0) }
+    var nomor by remember { mutableIntStateOf(0) }
 
     Column(
         modifier = modifier.fillMaxSize().padding(16.dp),
@@ -72,11 +72,11 @@ fun ScreenContent(modifier: Modifier = Modifier) {
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Text(
-            text = number.toString(),
+            text = nomor.toString(),
             style = MaterialTheme.typography.displayLarge
         )
         Button(
-            onClick = { number++ },
+            onClick = { nomor++ },
             modifier = Modifier.fillMaxWidth(0.5f).padding(top = 16.dp),
             contentPadding = PaddingValues(16.dp)
         ) {
